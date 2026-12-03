@@ -29,7 +29,7 @@ jobs:
       # Scan with the same toolchain that builds the release; vulnerability
       # results follow the toolchain. Pinned version, bump deliberately.
       - name: govulncheck
-        run: go run golang.org/x/vuln/cmd/govulncheck@v1.9.0 ./...
+        run: go run golang.org/x/vuln/cmd/govulncheck@v1.10.0 ./...
       - name: Build archives and checksums
         run: make release VERSION="$GITHUB_REF_NAME"
       - name: Check the packaged binary reports the tag
