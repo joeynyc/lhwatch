@@ -7,9 +7,9 @@ GitHub Actions runs `.github/workflows/ci.yml` on pushes to `main`, on pull requ
 | Test (linux) | `ubuntu-latest` | gofmt, vet, race tests, Python suites, cross builds |
 | Test (macos) | `macos-latest` | The same, plus the tmux TUI smoke test (`scripts/smoke.py`) |
 | lint | `ubuntu-latest` | staticcheck and govulncheck on the current stable Go |
-| Collector (Python 3.9, 3.14) | Python containers | Collector tests on the oldest and newest supported Python |
+| Collector (Python 3.9, 3.14, 3.15) | Python containers | Collector tests on the oldest supported Python and two newer versions |
 
-In summary, CI runs formatting, vet, race tests, and cross-compilation on Linux and macOS, staticcheck and govulncheck on Linux, and the collector tests on Python 3.9 and 3.14.
+In summary, CI runs formatting, vet, race tests, and cross-compilation on Linux and macOS, staticcheck and govulncheck on Linux, and the collector tests on Python 3.9, 3.14, and 3.15.
 
 The test jobs use the Go version from the `go.mod` directive, the oldest supported toolchain. The lint job uses the current stable Go, because vulnerability results follow the toolchain.
 

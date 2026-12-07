@@ -25,7 +25,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for how the collector, transport, and UI 
 
 ## The remote helper
 
-`internal/collector/helper.py` runs on every monitored host. It must stay compatible with Python 3.9 and use only the standard library, because lhwatch installs nothing on the hosts it watches. CI tests it on Python 3.9 and 3.14.
+`internal/collector/helper.py` runs on every monitored host. It must stay compatible with Python 3.9 and use only the standard library, because lhwatch installs nothing on the hosts it watches. CI tests it on Python 3.9, 3.14, and 3.15.
 
 ## Pull requests
 
